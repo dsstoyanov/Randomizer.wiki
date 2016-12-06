@@ -3,3 +3,6 @@
 
 ## [Entity Framework Core 1.0](https://channel9.msdn.com/Events/Build/2016/B852)
  Entity Framework (EF) is a popular data access technology for .NET applications. Entity Framework Core is a lightweight and extensible version of EF that brings new features, new platforms, and improved performance. In this new version EF can be used in ASP.NET Core, Universal Windows Platform (UWP), OSX, Linux, and traditional desktop applications.
+
+[Getting Started with ASP.NET Core and Entity Framework 6](https://docs.microsoft.com/en-us/aspnet/core/data/entity-framework-6)
+This article will show you how to use Entity Framework 6 inside an ASP.NET Core application.
