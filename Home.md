@@ -1,2 +1,1 @@
-# [ASP.NET Core](https://www.youtube.com/watch?v=DTSX35zbIR8)
-`## ASP.NET Core is a completely new web framework for building modern cloud-based web applications. In this presentation learn all about ASP.NET Core and including the latest features and innovations in MVC. You’ll see how you can build applications that run cross-platform on Windows, Mac and Linux via .NET Core. You’ll also see how ASP.NET Core MVC gives you a unified web programming model for building both web UI and web APIs.`
+ASP.NET Core 1.0
