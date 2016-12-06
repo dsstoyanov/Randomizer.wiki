@@ -6,4 +6,3 @@
 ***
 ## [Getting Started with ASP.NET Core and Entity Framework 6](https://docs.microsoft.com/en-us/aspnet/core/data/entity-framework-6)
 **This article will show you how to use Entity Framework 6 inside an ASP.NET Core application.**
-***
