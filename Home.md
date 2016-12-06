@@ -1,1 +1,1 @@
-ASP.NET Core 1.0
+[ASP.NET Core 1.0](https://github.com/dsstoyanov/Randomizer/wiki/ASP.NET-Core)
