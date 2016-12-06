@@ -1,1 +1,0 @@
-ASP.NET CORE 1.0
